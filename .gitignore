@@ -1,0 +1,42 @@
+
+# Python
+**/__pycache__/
+*.py[cod]
+**/venv/
+**/.venv/
+
+# Django
+backend/.env
+backend/db.sqlite3
+*.log
+staticfiles/
+
+# Node.js / Next.js
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Deployment
+.vercel/

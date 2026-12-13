@@ -289,7 +289,7 @@ export default function DashboardPage() {
               }`}
             >
               <Route size={19} />
-              <span className="text-sm font-medium">Location History</span>
+              <span className="text-sm font-semibold">Location History</span>
             </a>
 
             <a
@@ -303,7 +303,7 @@ export default function DashboardPage() {
               }`}
             >
               <Compass size={19} />
-              <span className="text-sm font-medium">Tracking</span>
+              <span className="text-sm font-semibold">Tracking</span>
             </a>
           </nav>
         </div>
@@ -330,10 +330,7 @@ export default function DashboardPage() {
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="hidden items-center gap-2 rounded-full bg-green-50 px-3 py-2 text-xs font-medium text-green-700 sm:flex">
-              <span className="h-2 w-2 rounded-full bg-green-500" />
-              Backend connected when API requests succeed
-            </div>
+            
 
             <button
               type="button"
@@ -516,7 +513,10 @@ export default function DashboardPage() {
                 </div>
               </div>
 
-              <MapContainer locations={history} />
+              <MapContainer
+  key={userIdentifier}
+  locations={history}
+/>
 
               <div className="flex flex-wrap gap-5 border-t border-slate-100 px-5 py-4 text-xs text-slate-500">
                 <span className="flex items-center gap-2">
@@ -657,7 +657,7 @@ export default function DashboardPage() {
                 </h3>
 
                 <p className="mt-1 text-xs text-slate-400">
-                  Previously recorded GPS positions
+                  Previously recorded GPS po sitions
                 </p>
               </div>
 
